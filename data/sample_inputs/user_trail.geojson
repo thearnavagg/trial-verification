@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "name": "User-provided trail",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "user-provided-trail-1",
+        "name": "Updated user-provided red route",
+        "highway": "path",
+        "role": "candidate",
+        "stroke": "#ff0000",
+        "source": "user-provided coordinates"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [15.766554, 47.875134],
+          [15.766527, 47.874895],
+          [15.766491, 47.874679],
+          [15.766511, 47.874521],
+          [15.766617, 47.874203],
+          [15.766695, 47.874032],
+          [15.766780, 47.873732],
+          [15.766783, 47.873557],
+          [15.766750, 47.873275],
+          [15.766907, 47.873041],
+          [15.767120, 47.872943],
+          [15.767549, 47.872892]
+        ]
+      }
+    }
+  ]
+}

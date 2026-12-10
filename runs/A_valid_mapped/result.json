@@ -1,0 +1,194 @@
+{
+  "ticket_id": "A_valid_mapped",
+  "timestamp": "2026-12-02T10:00:18+00:00",
+  "recommendation": "Accept",
+  "confidence": "high",
+  "reasons": [
+    "100% of the route lies within 10 m of, and runs parallel to, mapped trail trail-T1 (longest continuous match 100% of the route).",
+    "Terrain imagery independently shows a linear feature along the route (score 0.97)."
+  ],
+  "evidence_basis": {
+    "map_strong": true,
+    "terrain_strong": true,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": true
+  },
+  "stage1_inspection": {
+    "file": "demo_data\\A_valid_mapped\\Map_Routes.geojson",
+    "n_features": 2,
+    "crs_declared": "EPSG:4326",
+    "warnings": [],
+    "features": [
+      {
+        "role": "yellow",
+        "geometry": "LineString",
+        "properties": {
+          "name": "Main route",
+          "stroke": "#ffd700"
+        }
+      },
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "name": "Unidentified segment",
+          "stroke": "#e61e1e"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 491.52186446260066,
+      "n_parts": 1,
+      "n_vertices": 124,
+      "n_segments": 123,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        11.796326,
+        46.3987687
+      ],
+      "end_lonlat": [
+        11.8021705,
+        46.3994839
+      ],
+      "bounds_lonlat": [
+        11.796326,
+        46.3984965,
+        11.8021705,
+        46.3996064
+      ],
+      "crs_metric": "EPSG:32632"
+    },
+    "yellow": {
+      "length_m": 835.2493684308452
+    }
+  },
+  "stage2_reference": {
+    "source": "file",
+    "status": "ok",
+    "n_features": 2,
+    "error": null
+  },
+  "stage3_matching": {
+    "metrics": {
+      "n_samples": 165,
+      "length_m": 491.52186446260066,
+      "cov_tight": 1.0,
+      "cov_tight_dir": 1.0,
+      "cov_loose": 1.0,
+      "median_dist_m": 2.087910163655782,
+      "p90_dist_m": 3.8936389249661385,
+      "max_dist_m": 4.453291094566893,
+      "min_dist_m": 0.09507725362071147,
+      "longest_run_m": 491.52186446260066,
+      "longest_run_frac": 1.0,
+      "n_matched_sections": 1,
+      "n_unmatched_sections": 0,
+      "best_trail": "trail-T1",
+      "best_trail_tags": {
+        "highway": "path",
+        "sac_scale": "mountain_hiking"
+      },
+      "best_trail_share": 1.0,
+      "n_reference_trails": 2
+    },
+    "yellow_relation_informational": {
+      "min_dist_m": 182.98099242909174,
+      "median_dist_m": 253.98841412729877,
+      "frac_within_tight_tol": 0.0,
+      "note": "informational only; the red route is not required to follow the yellow route"
+    },
+    "sections": [
+      {
+        "status": "matched",
+        "start_m": 0.0,
+        "end_m": 491.52186446260066,
+        "length_m": 491.52186446260066,
+        "trail": "trail-T1"
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "ok",
+    "usable_for_accept": true,
+    "usable_for_reject": false,
+    "score": 0.9688311688311688,
+    "run_frac": 1.0,
+    "frac_exceed": 0.9757575757575757,
+    "ground_m_per_px": 0.7878119167141406,
+    "notes": [
+      "corridor looks like dense, dark, green canopy - a trail may be hidden, so 'no visible path' is not evidence against the route"
+    ],
+    "canopy_dense": true,
+    "green_fraction": 1.0,
+    "median_gray": 58.0,
+    "frac_valid_samples": 1.0,
+    "null_expectation": 0.2222222222222222,
+    "note_scope": "positive terrain evidence = a linear feature under the route; it cannot tell a walking path from a stream, road edge or fence line",
+    "georef": {
+      "a": 0.8753758580028543,
+      "tx": -1149355.702906847,
+      "ty": 5116677.2181372,
+      "method": "auto_fit_to_overlay",
+      "residual_px": 0.22809331119060516,
+      "frac_route_in_image": 1.0,
+      "frac_within_6px": 1.0,
+      "mask_coverage": 0.9975,
+      "ground_m_per_px": 0.7878119167141406,
+      "ok": true,
+      "notes": []
+    }
+  },
+  "config": {
+    "aoi_buffer_m": 150.0,
+    "osm_highway_tags": [
+      "path",
+      "footway",
+      "track",
+      "bridleway",
+      "steps",
+      "cycleway"
+    ],
+    "osm_timeout_s": 30,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      "demo_data\\A_valid_mapped\\Map_Routes.geojson",
+      "10fa6e9b2b4425fb"
+    ],
+    "visible": [
+      "demo_data\\A_valid_mapped\\Map_01_Routes_Visible.png",
+      "dfe44b8269ff40e4"
+    ],
+    "hidden": [
+      "demo_data\\A_valid_mapped\\Map_02_Routes_Hidden.png",
+      "08e1c299beee19c6"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

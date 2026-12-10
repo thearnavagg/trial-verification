@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+
+# Local analysis outputs (uncomment if these should stay out of Git)
+# runs/
+
+# Windows and macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

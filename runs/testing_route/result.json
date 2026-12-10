@@ -1,0 +1,183 @@
+{
+  "ticket_id": "testing_route",
+  "timestamp": "2026-12-05T13:54:48+00:00",
+  "recommendation": "Manual review",
+  "confidence": "n/a",
+  "reasons": [
+    "Reference map data could not be retrieved (ReadTimeout: HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=30)); no map evidence either way.",
+    "Terrain stage could not assess the route: no imagery supplied."
+  ],
+  "evidence_basis": {
+    "map_strong": false,
+    "terrain_strong": false,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": false
+  },
+  "stage1_inspection": {
+    "file": "runs\\testing_route\\coordinates_route.geojson",
+    "n_features": 1,
+    "crs_declared": "EPSG:4326",
+    "warnings": [
+      "No yellow reference feature found (not required for the decision)."
+    ],
+    "features": [
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "name": "User-provided route",
+          "stroke": "#ff0000",
+          "source": "user-provided coordinates"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 438.5635277363466,
+      "n_parts": 1,
+      "n_vertices": 7,
+      "n_segments": 6,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        27.893712,
+        78.072619
+      ],
+      "end_lonlat": [
+        27.89702,
+        78.06875
+      ],
+      "bounds_lonlat": [
+        27.893712,
+        78.06875,
+        27.89702,
+        78.072619
+      ],
+      "crs_metric": "EPSG:32635"
+    }
+  },
+  "stage2_reference": {
+    "source": "osm",
+    "status": "unavailable",
+    "n_features": 0,
+    "n_source_features": 0,
+    "error": "ReadTimeout: HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=30)",
+    "search_buffer_m": 438.5635277363466
+  },
+  "stage2_satellite_imagery": {
+    "status": "ok",
+    "source": "Microsoft Planetary Computer, Sentinel-2 L2A",
+    "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1",
+    "collection": "sentinel-2-l2a",
+    "search": {
+      "start_date": "2024-12-05",
+      "end_date": "2026-12-05",
+      "max_cloud_cover_percent": 20.0,
+      "surrounding_margin_m": 1000.0,
+      "tile_size_km": 20.0
+    },
+    "acquisitions": [
+      {
+        "item_id": "S2B_MSIL2A_20260827T113649_R123_T35XNG_20260827T151922",
+        "datetime": "2026-08-27T11:36:49.024000+00:00",
+        "cloud_cover_percent": 7.133693,
+        "tile_bounds_projected": [
+          519610.0,
+          8665200.0,
+          521710.0,
+          8667640.0
+        ]
+      }
+    ],
+    "missing_tiles_projected": [],
+    "crs": "EPSG:32635",
+    "bounds_projected": [
+      519610,
+      8665200.695,
+      521701.382,
+      8667640
+    ],
+    "width_pixels": 210,
+    "height_pixels": 244,
+    "resolution_m": 10,
+    "bands": [
+      {
+        "asset": "B04",
+        "color": "red",
+        "scale": 0.0001
+      },
+      {
+        "asset": "B03",
+        "color": "green",
+        "scale": 0.0001
+      },
+      {
+        "asset": "B02",
+        "color": "blue",
+        "scale": 0.0001
+      }
+    ],
+    "nodata": 0,
+    "cache_created_at": "2026-12-05T13:54:46.903854+00:00",
+    "cache_hit": false
+  },
+  "stage3_matching": {
+    "metrics": null,
+    "yellow_relation_informational": null,
+    "sections": [
+      {
+        "status": "unmatched",
+        "start_m": 0.0,
+        "end_m": 438.5635277363466,
+        "length_m": 438.5635277363466,
+        "trail": null
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "skipped",
+    "usable_for_accept": false,
+    "usable_for_reject": false,
+    "score": null,
+    "run_frac": 0.0,
+    "notes": [
+      "no imagery supplied"
+    ]
+  },
+  "config": {
+    "aoi_buffer_m": null,
+    "osm_highway_tags": null,
+    "osm_timeout_s": 30,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      "runs\\testing_route\\coordinates_route.geojson",
+      "29a275f6d2a5b0dc"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

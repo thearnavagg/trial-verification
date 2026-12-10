@@ -1,0 +1,57 @@
+{
+  "status": "ok",
+  "source": "Microsoft Planetary Computer, Sentinel-2 L2A",
+  "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "collection": "sentinel-2-l2a",
+  "search": {
+    "start_date": "2024-12-05",
+    "end_date": "2026-12-05",
+    "max_cloud_cover_percent": 20.0,
+    "surrounding_margin_m": 1000.0,
+    "tile_size_km": 20.0
+  },
+  "acquisitions": [
+    {
+      "item_id": "S2B_MSIL2A_20261204T053219_R105_T43RGL_20261204T073420",
+      "datetime": "2026-12-04T05:32:19.024000+00:00",
+      "cloud_cover_percent": 7.266717,
+      "tile_bounds_projected": [
+        207410.0,
+        3089520.0,
+        210050.0,
+        3092160.0
+      ]
+    }
+  ],
+  "missing_tiles_projected": [],
+  "crs": "EPSG:32644",
+  "bounds_projected": [
+    207410,
+    3089520.214,
+    210043.676,
+    3092160
+  ],
+  "width_pixels": 264,
+  "height_pixels": 264,
+  "resolution_m": 10,
+  "bands": [
+    {
+      "asset": "B04",
+      "color": "red",
+      "scale": 0.0001
+    },
+    {
+      "asset": "B03",
+      "color": "green",
+      "scale": 0.0001
+    },
+    {
+      "asset": "B02",
+      "color": "blue",
+      "scale": 0.0001
+    }
+  ],
+  "nodata": 0,
+  "cache_created_at": "2026-12-05T14:30:06.938529+00:00",
+  "cache_hit": true
+}

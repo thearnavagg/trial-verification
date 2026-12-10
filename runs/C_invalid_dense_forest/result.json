@@ -1,0 +1,191 @@
+{
+  "ticket_id": "C_invalid_dense_forest",
+  "timestamp": "2026-12-02T10:00:24+00:00",
+  "recommendation": "Manual review",
+  "confidence": "n/a",
+  "reasons": [
+    "No mapped trail near the route.",
+    "Dense canopy: imagery cannot rule a trail out, so a missing visible path counts for nothing."
+  ],
+  "evidence_basis": {
+    "map_strong": false,
+    "terrain_strong": false,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": false
+  },
+  "stage1_inspection": {
+    "file": "demo_data\\C_invalid_dense_forest\\Map_Routes.geojson",
+    "n_features": 2,
+    "crs_declared": "EPSG:4326",
+    "warnings": [],
+    "features": [
+      {
+        "role": "yellow",
+        "geometry": "LineString",
+        "properties": {
+          "name": "Main route",
+          "stroke": "#ffd700"
+        }
+      },
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "name": "Unidentified segment",
+          "stroke": "#e61e1e"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 523.7198902723459,
+      "n_parts": 1,
+      "n_vertices": 131,
+      "n_segments": 130,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        11.7960883,
+        46.3998258
+      ],
+      "end_lonlat": [
+        11.8024779,
+        46.4001193
+      ],
+      "bounds_lonlat": [
+        11.7960883,
+        46.3997868,
+        11.8024779,
+        46.4003241
+      ],
+      "crs_metric": "EPSG:32632"
+    },
+    "yellow": {
+      "length_m": 835.2493684308452
+    }
+  },
+  "stage2_reference": {
+    "source": "file",
+    "status": "ok",
+    "n_features": 1,
+    "error": null
+  },
+  "stage3_matching": {
+    "metrics": {
+      "n_samples": 176,
+      "length_m": 523.7198902723459,
+      "cov_tight": 0.0,
+      "cov_tight_dir": 0.0,
+      "cov_loose": 0.0,
+      "median_dist_m": 134.72902006327575,
+      "p90_dist_m": 176.8140342840618,
+      "max_dist_m": 201.24402846743607,
+      "min_dist_m": 92.89999834266641,
+      "longest_run_m": 0.0,
+      "longest_run_frac": 0.0,
+      "n_matched_sections": 0,
+      "n_unmatched_sections": 1,
+      "best_trail": null,
+      "best_trail_tags": null,
+      "best_trail_share": 0.0,
+      "n_reference_trails": 1
+    },
+    "yellow_relation_informational": {
+      "min_dist_m": 92.89999834266641,
+      "median_dist_m": 134.72902006327575,
+      "frac_within_tight_tol": 0.0,
+      "note": "informational only; the red route is not required to follow the yellow route"
+    },
+    "sections": [
+      {
+        "status": "unmatched",
+        "start_m": 0.0,
+        "end_m": 523.7198902723459,
+        "length_m": 523.7198902723459,
+        "trail": null
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "ok",
+    "usable_for_accept": true,
+    "usable_for_reject": false,
+    "score": 0.08685064935064939,
+    "run_frac": 0.17045454545454544,
+    "frac_exceed": 0.2897727272727273,
+    "ground_m_per_px": 0.7755705620241216,
+    "notes": [
+      "corridor looks like dense, dark, green canopy - a trail may be hidden, so 'no visible path' is not evidence against the route"
+    ],
+    "canopy_dense": true,
+    "green_fraction": 1.0,
+    "median_gray": 57.0,
+    "frac_valid_samples": 1.0,
+    "null_expectation": 0.2222222222222222,
+    "note_scope": "positive terrain evidence = a linear feature under the route; it cannot tell a walking path from a stream, road edge or fence line",
+    "georef": {
+      "a": 0.8891761454854998,
+      "tx": -1167480.6410919018,
+      "ty": 5197339.030500165,
+      "method": "auto_fit_to_overlay",
+      "residual_px": 0.9282845258712769,
+      "frac_route_in_image": 1.0,
+      "frac_within_6px": 0.9866666666666667,
+      "mask_coverage": 0.90125,
+      "ground_m_per_px": 0.7755705620241216,
+      "ok": true,
+      "notes": []
+    }
+  },
+  "config": {
+    "aoi_buffer_m": 150.0,
+    "osm_highway_tags": [
+      "path",
+      "footway",
+      "track",
+      "bridleway",
+      "steps",
+      "cycleway"
+    ],
+    "osm_timeout_s": 30,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      "demo_data\\C_invalid_dense_forest\\Map_Routes.geojson",
+      "2b5e77d9be2bfccd"
+    ],
+    "visible": [
+      "demo_data\\C_invalid_dense_forest\\Map_01_Routes_Visible.png",
+      "ff6ba0e65e173812"
+    ],
+    "hidden": [
+      "demo_data\\C_invalid_dense_forest\\Map_02_Routes_Hidden.png",
+      "fcde2e3b968e0301"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

@@ -1,0 +1,157 @@
+{
+  "ticket_id": "user_trail_updated_red_route_check",
+  "timestamp": "2026-12-02T14:57:12+00:00",
+  "recommendation": "Manual review",
+  "confidence": "n/a",
+  "reasons": [
+    "Partial map match: 16% of the route follows a mapped reference line; 1 unmatched section(s): 0-239 m.",
+    "Terrain stage could not assess the route: no imagery supplied."
+  ],
+  "evidence_basis": {
+    "map_strong": false,
+    "terrain_strong": false,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": false
+  },
+  "stage1_inspection": {
+    "file": "user_trail.geojson",
+    "n_features": 1,
+    "crs_declared": "EPSG:4326",
+    "warnings": [
+      "No yellow reference feature found (not required for the decision)."
+    ],
+    "features": [
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "id": "user-provided-trail-1",
+          "name": "Updated user-provided red route",
+          "highway": "path",
+          "stroke": "#ff0000",
+          "source": "user-provided coordinates"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 289.7767812620664,
+      "n_parts": 1,
+      "n_vertices": 12,
+      "n_segments": 11,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        15.766554,
+        47.875134
+      ],
+      "end_lonlat": [
+        15.767549,
+        47.872892
+      ],
+      "bounds_lonlat": [
+        15.766491,
+        47.872892,
+        15.767549,
+        47.875134
+      ],
+      "crs_metric": "EPSG:32633"
+    }
+  },
+  "stage2_reference": {
+    "source": "file",
+    "status": "ok",
+    "n_features": 19,
+    "n_source_features": 1412,
+    "error": null,
+    "search_buffer_m": 289.7767812620664
+  },
+  "stage3_matching": {
+    "metrics": {
+      "n_samples": 98,
+      "length_m": 289.7767812620664,
+      "cov_tight": 0.20408163265306123,
+      "cov_tight_dir": 0.16326530612244897,
+      "cov_loose": 0.25510204081632654,
+      "median_dist_m": 47.52010166208288,
+      "p90_dist_m": 79.36027200176406,
+      "max_dist_m": 85.82311106850199,
+      "min_dist_m": 0.24105251274592002,
+      "longest_run_m": 50.79823196075321,
+      "longest_run_frac": 0.17530124994663615,
+      "n_matched_sections": 1,
+      "n_unmatched_sections": 1,
+      "best_trail": "115320305",
+      "best_trail_tags": {
+        "osm_way_id": "115320305",
+        "highway": "track",
+        "tracktype": "grade3"
+      },
+      "best_trail_share": 1.0,
+      "n_reference_trails": 19
+    },
+    "yellow_relation_informational": null,
+    "sections": [
+      {
+        "status": "unmatched",
+        "start_m": 0.0,
+        "end_m": 238.9911598037661,
+        "length_m": 241.9911598037661,
+        "trail": null
+      },
+      {
+        "status": "matched",
+        "start_m": 241.97854930131317,
+        "end_m": 289.7767812620664,
+        "length_m": 50.79823196075321,
+        "trail": "115320305"
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "skipped",
+    "usable_for_accept": false,
+    "usable_for_reject": false,
+    "score": null,
+    "run_frac": 0.0,
+    "notes": [
+      "no imagery supplied"
+    ]
+  },
+  "config": {
+    "aoi_buffer_m": null,
+    "osm_highway_tags": null,
+    "osm_timeout_s": 30,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      ".\\user_trail.geojson",
+      "7913e8a5f2543f80"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

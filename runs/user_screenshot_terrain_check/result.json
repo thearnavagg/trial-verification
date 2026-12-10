@@ -1,0 +1,154 @@
+{
+  "ticket_id": "user_screenshot_terrain_check",
+  "timestamp": "2026-12-02T14:31:23+00:00",
+  "recommendation": "Manual review",
+  "confidence": "n/a",
+  "reasons": [
+    "No reference map data was requested.",
+    "Terrain stage could not assess the route: georeferencing could not be verified against the overlay."
+  ],
+  "evidence_basis": {
+    "map_strong": false,
+    "terrain_strong": false,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": false
+  },
+  "stage1_inspection": {
+    "file": "Map_Routes.geojson",
+    "n_features": 1,
+    "crs_declared": "EPSG:4326",
+    "warnings": [
+      "No yellow reference feature found (not required for the decision)."
+    ],
+    "features": [
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "stroke": "#ff0000",
+          "name": "OSM public walking route"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 3669.5159368873174,
+      "n_parts": 1,
+      "n_vertices": 88,
+      "n_segments": 87,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        15.745125,
+        47.891851
+      ],
+      "end_lonlat": [
+        15.782539,
+        47.874064
+      ],
+      "bounds_lonlat": [
+        15.745,
+        47.874064,
+        15.782539,
+        47.891851
+      ],
+      "crs_metric": "EPSG:32633"
+    }
+  },
+  "stage2_reference": {
+    "source": "none",
+    "status": "skipped",
+    "n_features": 0,
+    "n_source_features": 0,
+    "error": null,
+    "search_buffer_m": 3669.5159368873174
+  },
+  "stage3_matching": {
+    "metrics": null,
+    "yellow_relation_informational": null,
+    "sections": [
+      {
+        "status": "unmatched",
+        "start_m": 0.0,
+        "end_m": 3669.5159368873174,
+        "length_m": 3669.5159368873174,
+        "trail": null
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "not_assessable",
+    "usable_for_accept": false,
+    "usable_for_reject": false,
+    "score": null,
+    "run_frac": 0.0,
+    "frac_exceed": null,
+    "ground_m_per_px": 1.666828802230825,
+    "notes": [
+      "georeferencing could not be verified against the overlay"
+    ],
+    "canopy_dense": null,
+    "green_fraction": null,
+    "median_gray": null,
+    "georef": {
+      "a": 0.40234923192789984,
+      "tx": -704396.9691897632,
+      "ty": 2450001.3473714315,
+      "method": "auto_fit_to_overlay",
+      "residual_px": 13.360567092895508,
+      "frac_route_in_image": 1.0,
+      "frac_within_6px": 0.10187959684009806,
+      "mask_coverage": 0.035,
+      "ground_m_per_px": 1.666828802230825,
+      "ok": false,
+      "notes": [
+        "horizontal/vertical scale estimates disagree by >15% (map tilted/rotated?).",
+        "alignment check failed (residual 13.4px, on-overlay 10%, overlay-covered 4%, in-image 100%)."
+      ]
+    }
+  },
+  "config": {
+    "aoi_buffer_m": null,
+    "osm_highway_tags": null,
+    "osm_timeout_s": 30,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      ".\\Map_Routes.geojson",
+      "440ea8d96e0a2368"
+    ],
+    "visible": [
+      ".\\image marked.jpeg",
+      "b2870ab9aead84f0"
+    ],
+    "hidden": [
+      ".\\image hidden.jpeg",
+      "dfd1e1500561b92f"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

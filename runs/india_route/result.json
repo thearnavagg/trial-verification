@@ -1,0 +1,204 @@
+{
+  "ticket_id": "india_route",
+  "timestamp": "2026-12-05T14:36:13+00:00",
+  "recommendation": "Accept",
+  "confidence": "medium",
+  "reasons": [
+    "97% of the route lies within 10 m of, and runs parallel to, mapped line way/456168491 (longest continuous match 100% of the route).",
+    "Terrain imagery could not be used (no imagery supplied), so this rests on map data alone."
+  ],
+  "evidence_basis": {
+    "map_strong": true,
+    "terrain_strong": false,
+    "terrain_weak_and_usable": false,
+    "terrain_would_accept": false
+  },
+  "stage1_inspection": {
+    "file": "runs\\india_route\\coordinates_route.geojson",
+    "n_features": 1,
+    "crs_declared": "EPSG:4326",
+    "warnings": [
+      "No yellow reference feature found (not required for the decision)."
+    ],
+    "features": [
+      {
+        "role": "red",
+        "geometry": "LineString",
+        "properties": {
+          "name": "User-provided route",
+          "stroke": "#ff0000",
+          "source": "user-provided coordinates"
+        }
+      }
+    ],
+    "role_inference": "properties",
+    "red": {
+      "length_m": 892.8802544444529,
+      "n_parts": 1,
+      "n_vertices": 4,
+      "n_segments": 3,
+      "gap_between_parts_m": [],
+      "start_lonlat": [
+        78.037492,
+        27.913507
+      ],
+      "end_lonlat": [
+        78.044048,
+        27.907947
+      ],
+      "bounds_lonlat": [
+        78.037492,
+        27.907947,
+        78.044048,
+        27.913507
+      ],
+      "crs_metric": "EPSG:32644"
+    }
+  },
+  "stage2_reference": {
+    "source": "osm",
+    "status": "ok",
+    "n_features": 793,
+    "n_source_features": 793,
+    "error": null,
+    "search_buffer_m": 892.8802544444529
+  },
+  "stage2_satellite_imagery": {
+    "status": "ok",
+    "source": "Microsoft Planetary Computer, Sentinel-2 L2A",
+    "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1",
+    "collection": "sentinel-2-l2a",
+    "search": {
+      "start_date": "2024-12-05",
+      "end_date": "2026-12-05",
+      "max_cloud_cover_percent": 20.0,
+      "surrounding_margin_m": 1000.0,
+      "tile_size_km": 20.0
+    },
+    "acquisitions": [
+      {
+        "item_id": "S2B_MSIL2A_20261204T053219_R105_T43RGL_20261204T073420",
+        "datetime": "2026-12-04T05:32:19.024000+00:00",
+        "cloud_cover_percent": 7.266717,
+        "tile_bounds_projected": [
+          207410.0,
+          3089520.0,
+          210050.0,
+          3092160.0
+        ]
+      }
+    ],
+    "missing_tiles_projected": [],
+    "crs": "EPSG:32644",
+    "bounds_projected": [
+      207410,
+      3089520.214,
+      210043.676,
+      3092160
+    ],
+    "width_pixels": 264,
+    "height_pixels": 264,
+    "resolution_m": 10,
+    "bands": [
+      {
+        "asset": "B04",
+        "color": "red",
+        "scale": 0.0001
+      },
+      {
+        "asset": "B03",
+        "color": "green",
+        "scale": 0.0001
+      },
+      {
+        "asset": "B02",
+        "color": "blue",
+        "scale": 0.0001
+      }
+    ],
+    "nodata": 0,
+    "cache_created_at": "2026-12-05T14:30:06.938529+00:00",
+    "cache_hit": true
+  },
+  "stage3_matching": {
+    "metrics": {
+      "n_samples": 299,
+      "length_m": 892.8802544444529,
+      "cov_tight": 1.0,
+      "cov_tight_dir": 0.9698996655518395,
+      "cov_loose": 1.0,
+      "median_dist_m": 1.4363342124129657,
+      "p90_dist_m": 3.216675622392492,
+      "max_dist_m": 4.074131128268161,
+      "min_dist_m": 0.004445886225585974,
+      "longest_run_m": 892.8802544444529,
+      "longest_run_frac": 1.0,
+      "n_matched_sections": 1,
+      "n_unmatched_sections": 0,
+      "best_trail": "way/456168491",
+      "best_trail_tags": {
+        "highway": "primary",
+        "surface": "paved"
+      },
+      "best_trail_share": 1.0,
+      "n_reference_trails": 793
+    },
+    "yellow_relation_informational": null,
+    "sections": [
+      {
+        "status": "matched",
+        "start_m": 0.0,
+        "end_m": 892.8802544444529,
+        "length_m": 892.8802544444529,
+        "trail": "way/456168491"
+      }
+    ]
+  },
+  "stage4_terrain": {
+    "status": "skipped",
+    "usable_for_accept": false,
+    "usable_for_reject": false,
+    "score": null,
+    "run_frac": 0.0,
+    "notes": [
+      "no imagery supplied"
+    ]
+  },
+  "config": {
+    "aoi_buffer_m": null,
+    "osm_highway_tags": null,
+    "osm_timeout_s": 300,
+    "sample_step_m": 3.0,
+    "tol_tight_m": 10.0,
+    "tol_loose_m": 25.0,
+    "max_bearing_diff_deg": 35.0,
+    "min_run_m": 15.0,
+    "map_strong_coverage": 0.8,
+    "map_strong_longest_run": 0.6,
+    "far_from_map_m": 50.0,
+    "max_align_residual_px": 3.0,
+    "max_ground_m_per_px": 2.5,
+    "lateral_tol_m": 2.0,
+    "control_offsets_m": [
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "terrain_gap_close_m": 10.0,
+    "terrain_strong_score": 0.6,
+    "terrain_strong_run": 0.5,
+    "terrain_weak_score": 0.15,
+    "canopy_green_fraction": 0.85,
+    "canopy_dark_gray": 100.0,
+    "allow_terrain_only_accept": false,
+    "min_route_length_m": 20.0
+  },
+  "inputs": {
+    "geojson": [
+      "runs\\india_route\\coordinates_route.geojson",
+      "2bd5453f29c63009"
+    ]
+  },
+  "note": "Recommendation only - not a business approval. Thresholds are uncalibrated placeholders."
+}

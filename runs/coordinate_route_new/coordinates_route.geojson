@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "User-provided route",
+        "role": "candidate",
+        "stroke": "#ff0000",
+        "source": "user-provided coordinates"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.913507,
+            78.037492
+          ],
+          [
+            27.912112,
+            78.039154
+          ],
+          [
+            27.910841,
+            78.040679
+          ],
+          [
+            27.907947,
+            78.044048
+          ]
+        ]
+      }
+    }
+  ]
+}
